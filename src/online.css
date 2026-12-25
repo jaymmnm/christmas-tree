@@ -1,0 +1,26 @@
+.arriving :is(#top,#foot,#lyrics,#restore){display:none}
+#welcome{position:fixed;inset:0;z-index:3;display:flex;align-items:center;flex-direction:column;justify-content:space-between;text-align:center;pointer-events:auto;
+  padding:max(4.4dvh,env(safe-area-inset-top)) 12px max(3.6dvh,env(safe-area-inset-bottom));
+  background:linear-gradient(#070e241c,transparent 26%,transparent 75%,#050d2466)}
+.salute,.actions{animation:appear .8s ease-out both}
+.salute h1{font:500 clamp(26px,min(8.9vw,5.6dvh),54px)/1.32 "Songti SC",STSong,"SimSun",serif;
+  margin:1.2dvh 0 1dvh;color:#fff8f0;letter-spacing:.19em;padding-left:.19em;text-shadow:0 0 24px #98baff70}
+.salute p,.privacy{margin:0;color:#c1cee9;letter-spacing:.15em;font-size:clamp(12px,1.7dvh,16px)}
+.ornament{display:flex;align-items:center;justify-content:center;gap:15px;color:#ffdeba;font-size:20px;line-height:1;text-shadow:0 0 12px #f5b9a7}
+.ornament:before,.ornament:after{content:"";height:1px;width:54px;background:linear-gradient(to right,transparent,#ffe6cd97)}
+.ornament:after{transform:rotate(180deg)}
+.entrances{display:flex;align-items:center;justify-content:center;gap:12px}
+.entrances button{height:clamp(42px,6dvh,54px);min-width:min(42vw,170px);font-size:clamp(14px,1.8dvh,17px);letter-spacing:.06em;
+ border:1px solid #afc1f866;border-radius:30px;background:#152348c9;color:#eef4ff;transition:background .2s,transform .2s}
+.entrances svg{width:18px;height:18px}
+#interact{background:linear-gradient(110deg,#ffebd6,#f5c6bb);color:#352439;border-color:#fff5dbb3;box-shadow:0 4px 28px #f1a5af21}
+.entrances button:hover{transform:translateY(-2px);border-color:#fff}
+.privacy{margin-top:1.65dvh;letter-spacing:.05em;font-size:clamp(11px,1.45dvh,13px);color:#b6c4e1}
+#upgrade{position:fixed;z-index:6;left:50%;transform:translateX(-50%);bottom:max(94px,env(safe-area-inset-bottom));display:flex;gap:5px;align-items:center;
+ border-radius:18px;padding:6px 9px 6px 15px;background:#17233ff7;border:1px solid #9caed551;white-space:nowrap;font-size:13px}
+#refresh{color:#ffdeba}
+@keyframes appear{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(max-height:600px){.salute p,.ornament{display:none}.salute h1{margin:.2dvh 0}
+ #welcome{padding-top:3dvh;padding-bottom:2dvh}.privacy{margin-top:1dvh}.entrances button{height:38px;min-width:135px}}
+@media(max-height:430px){.privacy{display:none}.salute h1{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.salute,.actions{animation:none}}
